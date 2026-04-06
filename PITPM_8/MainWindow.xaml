@@ -1,0 +1,14 @@
+﻿<Window x:Class="PITPM_8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PITPM_8"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="150" Width="280" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="10">
+        <TextBox x:Name="tbInput" Margin="5" HorizontalContentAlignment="Center"/>
+        <Button x:Name="btnCalc" Content="Посчитать" Margin="5" Click="btnCalc_Click"/>
+        <TextBox x:Name="tbOutput" Margin="5" HorizontalContentAlignment="Center" IsReadOnly="True"/>
+    </StackPanel>
+</Window>
